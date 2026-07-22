@@ -1,5 +1,5 @@
 # 💫 About Me:
-NAME: MD FAAZIL AMMAR P<br>ROLE: Final-Year Computer Science Engineering Student<br>Location: Ambur, Tamil Nadu, India<br>INSTITUTE :C. ABDUL HAKEEM COLLEGE OF ENGINEERING & TECHNOLOGY<br><br>FOCUS:<br><br>  - Full-Stack Web Development<br> <br>Status: Open to Internships
+NAME: MD FAAZIL AMMAR P<br>ROLE: Final-Year Computer Science Engineering Student<br>Location: Ambur, Tamil Nadu, India<br>INSTITUTE :C. ABDUL HAKEEM COLLEGE OF ENGINEERING & TECHNOLOGY<br><br>FOCUS:<br><br>  - Full-Stack Web Development<br> <br>STATUS: Open to Internships
 
 
 ## 🌐 Socials:
